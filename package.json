@@ -31,18 +31,18 @@
     }
   },
   "dependencies": {
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.1",
     "pretty-bytes": "^5.3.0"
   },
   "devDependencies": {
-    "@actions/core": "^1.2.6",
+    "@actions/core": "^1.9.1",
     "@actions/github": "^4.0.0",
     "@rollup/plugin-commonjs": "^13.0.0",
     "@rollup/plugin-node-resolve": "^8.1.0",
     "husky": "^4.2.5",
-    "lint-staged": "^10.2.11",
+    "lint-staged": "^17.6.3",
     "prettier": "^2.0.5",
-    "rollup": "^2.21.0",
+    "rollup": "^2.80.0",
     "rollup-plugin-node-externals": "^2.2.0",
     "uvu": "^0.1.0"
   }
